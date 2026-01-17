@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Anonymous Feedback</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🔐 Anonymous Feedback Box</h1>
+
+<p>
+This page allows you to share feedback, frustration or ideas completely anonymously.<br>
+<strong>No IP addresses, cookies or personal data are stored.</strong>
+</p>
+
+<form action="submit.php" method="POST">
+  <label for="category">Category</label>
+  <select name="category" id="category">
+    <option>Frustration</option>
+    <option>Criticism</option>
+    <option>Suggestion</option>
+    <option>Praise</option>
+  </select>
+
+  <label for="message">Message</label>
+  <textarea id="message"
+          name="message"
+          required
+          minlength="20"
+          maxlength="2000"
+          oninvalid="this.setCustomValidity('Please enter at least 20 letters.')"
+          oninput="this.setCustomValidity('')"
+          placeholder="Write whatever you want to say…"></textarea>
+
+  <button type="submit">Submit anonymously</button>
+</form>
+
+</body>
+</html>
